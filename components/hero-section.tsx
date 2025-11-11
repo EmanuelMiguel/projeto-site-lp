@@ -9,6 +9,9 @@ import { HeroHeader } from './header';
 import { gsap } from 'gsap';
 // ⬅️ Importação do novo componente de Carrossel
 import { EmblaCarousel } from '@/components/EmblaCarousel';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+gsap.registerPlugin(ScrollTrigger);
 
 const transitionVariants = {
   container: {
